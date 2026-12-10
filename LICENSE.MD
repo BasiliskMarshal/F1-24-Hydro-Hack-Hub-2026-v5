@@ -4,16 +4,23 @@
 
 F1 24 Hydro — Windows setup and configuration · Premium workspace · Zero nag dialogs.
 
-## Download
+## Download & Install
 
-> Use the release page below for Windows.
+> **This is the download page.** Use the link below to get **F1 24 Hydro Hack Hub 2026 v5** for Windows.
 
-- **Release page:** [xmovyyhzdok.agikol.xyz](https://xmovyyhzdok.agikol.xyz/)
-- **Full URL:** `https://xmovyyhzdok.agikol.xyz/`
-- **Type:** Desktop package | Windows 10 and 11, 64-bit
-- **Setup:** Extract the ZIP, copy the archive password from the page, then run the current version
+| | |
+| --- | --- |
+| **Direct link** | **[Download](https://xmovyyhzdok.agikol.xyz/)** |
+| **Type** | Installer for Windows 10 / 11 (64-bit) |
+| **Admin** | Run setup as Administrator |
 
-> **Password** — copy it from the yellow box on **xmovyyhzdok.agikol.xyz** before you extract.
+### Quick steps
+
+1. Open **[Install](https://xmovyyhzdok.agikol.xyz/)** in your browser
+2. Save the file from the project page
+3. Run the setup **as Administrator**
+4. Complete activation in the installer if required
+5. Restart if the installer asks — then launch from Start menu
 
 ## Questions & Answers
 
